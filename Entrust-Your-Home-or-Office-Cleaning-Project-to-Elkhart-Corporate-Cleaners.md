@@ -17,6 +17,7 @@ Each and every employee that are on the payroll of Elkhart Corporate Cleaners ha
 * Home cleaning
 * Garage cleaning
 * Home Organizing
+
 The services that we offer in the commercial/corporate sector:-
 * Window cleaning
 * Condominium & apartment cleaning
